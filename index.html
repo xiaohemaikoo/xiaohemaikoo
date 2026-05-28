@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Academic Webpage" />
+    <meta name="author" content="xianghema" />
+    <title id="title"></title>
+
+    <!-- Icon -->
+    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
+
+    <!-- Bootstrap icons-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Google fonts-->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap"
+        rel="stylesheet" />
+
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
+    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="static/css/stylesheet.css">
+
+    <!-- Bootstrap core JS-->
+    <script type="text/javascript" src="static/js/bootstrap.bundle.min.js"></script>
+
+    <!-- For Compatability -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    
+    <!-- Markdown -->
+    <script type="text/javascript" src="static/js/marked.min.js"></script>
+
+    <!-- Mathematics -->
+    <script>
+        // See https://docs.mathjax.org/en/latest/index.html for more details.
+        MathJax = {
+            tex: {
+                packages: {},              // extensions to use
+                inlineMath: [              // start/end delimiter pairs for in-line math
+                    ['$', '$'],
+                    ['\\(', '\\)']
+                ],
+                displayMath: [             // start/end delimiter pairs for display math
+                    ['$$', '$$'],
+                    ['\\[', '\\]']
+                ],
+                processEscapes: false,      // use \$ to produce a literal dollar sign
+                processEnvironments: true, // process \begin{xxx}...\end{xxx} outside math mode
+                processRefs: true,         // process \ref{...} outside of math mode
+                digits: /^(?:[0-9]+(?:\{,\}[0-9]{3})*(?:\.[0-9]*)?|\.[0-9]+)/,    // pattern for recognizing numbers
+                tags: 'all',              // or 'ams' or 'all'
+                tagSide: 'right',          // side for \tag macros
+                tagIndent: '0.8em',        // amount to indent tags
+                useLabelIds: true,         // use label name rather than tag for ids
+                maxMacros: 10000,          // maximum number of macro substitutions per expression
+                maxBuffer: 5 * 1024,       // maximum size for the internal TeX string (5K)
+                // baseURL:                   // URL for use with links to tags (when there is a <base> tag in effect)
+                // (document.getElementsByTagName('base').length === 0) ? '' : String(document.location).replace(/#.*$/, ''),
+                formatError:               // function called when TeX syntax errors occur
+                    (jax, err) => jax.formatError(err)
+            }
+        };
+    </script>
+    <script type="text/javascript">
+        window.onload = function() {
+            var url = window.location.href;
+            var omnibox_index = url.indexOf("omnibox")
+            if (omnibox_index != -1) {
+                var content = document.getElementById('sa_content')
+                content.style.display = "block"
+            }
+        }
+    </script>
+    <script type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <!-- Core JS-->
+    <script type="text/javascript" src="static/js/scripts.js"></script>
+    <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
+
+</head>
+
+<body id="page-top">
+    <!-- Navigation-->
+    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
+        <div class="container px-5">
+            <a id="page-top-title" class="navbar-brand fw-bold" href="">Xianghe Ma</a>
+            <!-- <a href="#page-top"><img src="static/assets/img/CUMT_LOGO.svg" style="width: 11rem;"></a> -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                MENU
+                <i class="bi-list"></i>
+            </button>
+			<!-- 
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#page-top">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#publications">PUBLICATIONS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-lg-3" href="#awards">AWARDS</a>
+                    </li>
+
+                </ul>
+            </div>
+			-->
+        </div>
+    </nav>
+
+    <!-- Top Section -->
+    <section class="top-section" style="background-image: url('static/assets/img/background.jpeg');">
+        <div class="top-section-content">
+            <div class="container px-5">
+                <h2 id="top-section-bg-text" class="text-white display-3 lh-1 font-alt"></h2>
+            </div>
+        </div>
+    </section>
+    <!-- Top Section -->
+
+    <!-- Photo -->
+    <div class="container px-5">
+        <div id="avatar">
+            <img class="shadow" src="static/assets/img/photo-me.jpg">
+        </div>
+    </div>
+    <!-- Photo -->
+    
+    <!-- Home -->
+    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="home">
+        <div class="container px-5">
+            <header>
+                <h2 id="home-subtitle"> Xianghe Ma </h2>
+                <!-- <span class="bi bi-list"></span> -->
+            </header>
+            <div class="main-body" id="home-md">
+			    <p>
+				    I am currently working as a computer vision engineer at <a href="https://www.mobis.co.kr/ ">Hyundai Mobis</a> Europe, specializing in deep learning and scene perception for autonomous driving.
+                    Previously, I was a Natural Language Processing researcher at <a href="https://www.uni-heidelberg.de/">Heidelberg University</a> and <a href="https://www.h-its.org/ ">Heidelberg Institute for Theoretical Study / HITS</a>, 
+                    where I focused on the lexical semantic change. 
+                    I completed my master's degree in Scientific Computing at <a href="https://www.uni-heidelberg.de/">Heidelberg University</a>. 
+                    <!-- Before that, I received my bachelor's degree in Computer Science and Technology from  <a href="https://www.h-its.org/ ">Shandong University of Science and Technology</a>,
+                    then worked in algorithm and software development at <a href="https://www.huawei.com/en/">Huawei Technology Coorporation</a>.
+                    -->
+                    Before that, I received my bachelor's degree in Computer Science and Technology,
+                    then worked in algorithm and software design and delivery at <a href="https://www.huawei.com/en/">Huawei Technology</a>.
+			    </p>
+                <!-- Hi everyone - I am on job market now, actively looking for research scientist / engineer jobs, and would appreciate your support. Thank you in advance for any connections, advice, or opportunities you can offer. -->
+                <p style="text-align:center">
+                <a href="mailto:xiaohemaikoo@gmail.com">Email</a> &nbsp/&nbsp
+                <a href="static/assets/cv/Xianghe_cv.pdf">CV</a> &nbsp/&nbsp
+                <a href="static/assets/cv/Xianghe_cv_cn.pdf">CV-cn</a> &nbsp/&nbsp
+                <a href="https://github.com/xiaohemaikoo">Github</a> &nbsp/&nbsp
+                <a href="https://gitlab.com/xiaohemaikoo">GitLab</a>
+                </p>
+			</div>
+        </div>
+    </section>
+    <!-- 
+    <div style="width: 100%; background-color: #FF474C; opacity: 0.9;">
+        <h1 id="publications-subtitle" class="container px-5" style="padding: 30px 0px; line-height: 4rem; font-size: 2.6rem;">Experiences</h1>
+    </div>
+    -->
+    <div style="width: 100%; height: 100px; background-color: #FF474C; opacity: 0.9;">
+        
+    </div>
+    
+    <!-- Awards -->
+    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="awards">
+        <div class="container px-5">
+            <header onclick="experiences_click()">
+                <h2 id="awards-subtitle"> <a href='javascript:void(0)'>Experiences</a> </h2>
+            </header>
+            <div style="display:block;" id='experiences_content'>
+            
+                <h3 style="position: relative;  margin-top: 30px;" >Education</h3>
+                <div style="height: 100px; position: relative;  margin-top: 30px;" >
+                    <img src='static/assets/img/HeidelbergUniversity.png' height=100% >
+                    <img src='static/assets/img/sdkd.png' height=100% style=" position: relative;  margin-left: 80px;">
+                </div>
+                
+                <h3 style="position: relative;  margin-top: 30px;" >Work Experience</h3>
+                <div style="height: 100px; position: relative;  margin-top: 30px;" >
+                    <img src='static/assets/img/huawei.png' height=100% >
+                    
+                </div>
+                
+                <h3 style="position: relative;  margin-top: 30px;" >Internship & Mini Job</h3>
+                <div style="height: 100px; position: relative;  margin-top: 30px;" >
+                    <img src='static/assets/img/hits.png' height=100% >
+                    <img src='static/assets/img/iwrssc.png' height=100% style=" position: relative;  margin-left: 60px;" >
+                    <img src='static/assets/img/py4dgeo_logo.png' height=60% style=" position: relative;  margin-left: 60px;" >
+                    <img src='static/assets/img/qianxin.png' height=80% style=" position: relative;  margin-left: 60px;" >
+                    <img src='static/assets/img/hyundai.png' height=100% style=" position: relative;  margin-left: 60px;" >
+                </div>
+            
+            </div>
+            <script type="text/javascript">
+                      function experiences_click() {
+                        var content = document.getElementById('experiences_content')
+                        if (content.style.display == "none") {
+                          content.style.display = "block"
+                        } else {
+                          content.style.display = "none"
+                        }
+                      }
+            </script>
+        </div>
+    </section>
+    <!-- Awards -->
+    
+    <div style="width: 100%; height: 100px; background-color: var(--h-title-color); opacity: 0.9;">
+        
+    </div>
+    
+    <!-- Publications -->
+    <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="publications">
+        <div class="container px-5">
+            <header onclick="cv_click()">
+                <h2 id="publications-subtitle"><a href='javascript:void(0)'>Computer Vision</a></h2>
+            </header>
+            
+            <script type="text/javascript">
+                      function cv_click() {
+                        var content = document.getElementById('cv_content')
+                        if (content.style.display == "none") {
+                          content.style.display = "block"
+                        } else {
+                          content.style.display = "none"
+                        }
+                      }
+            </script>
+            
+            <div style="display:none;" id='cv_content'>
+            <div>
+                <h3 style="padding: 15px 0px;" >Scene Perception and Visualization for Autonomous Driving</h3>
+                <div class="main-body" id="publications-md" onmouseout="oracle_showcase_stop()" onmouseover="oracle_showcase_start()"  onclick="oracle_showcase_click()">
+                    <div class="one_trailer_video" style="width: 500px; position: relative;"  id='oracle_showcase_wrapper' >
+                      <div class="two_trailer_video" id='oracle_showcase_image'>
+                        <video width=100% muted autoplay loop controls>
+                          <source src="static/assets/img/oracle_showcase.mp4" type="video/mp4">
+                        </video>
+                      </div>
+                      <img src='static/assets/img/oracle_showcase.png' id='trailer_before' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function oracle_showcase_start() {
+                        var w = document.getElementById('oracle_showcase_wrapper').style.width
+                        if (w == "500px") {
+                          document.getElementById('oracle_showcase_image').style.opacity = "1";
+                        }
+                      }
+                    
+                      function oracle_showcase_stop() {
+                        var w = document.getElementById('oracle_showcase_wrapper').style.width
+                        if (w == "500px") {
+                          document.getElementById('oracle_showcase_image').style.opacity = "0";
+                        }
+                      }
+                      oracle_showcase_stop()
+                      function oracle_showcase_click() {
+                        var w = document.getElementById('oracle_showcase_wrapper').style.width
+                        if (w == "500px") {
+                          document.getElementById('oracle_showcase_wrapper').style.width = "1300px";
+                          document.getElementById('oracle_showcase_image').style.opacity = "1";
+                        } else {
+                          document.getElementById('oracle_showcase_wrapper').style.width = "500px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;"> Video: Showcase of Scene Perception and Annotation Tool for Autonomous Driving </p>
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Implement image segmentation using the Segment Anything framework, achieving real-time segmentation on the frontend.
+                </p>
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Train the neural network for scene perception and offline annotation, such as object detection, segmentation, depth, key points detection, optical flow, scene flow, and dense and long-range motion from a video sequence. 
+                </p>
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Develop visualization and annotation web tools for scene perception, implement 2D and 3D web viewers to visualize and interact with the raw sensor data and annotations, such as multi-camera images, Lidar point clouds, GPS trajectory, key points, objects, free space, segmentation masks, vSLAM key points and trajectory.
+                </p>
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Optimize backend logic and frontend realtime rendering.
+                </p>
+            </div>
+            <div>
+                <h3 style="padding: 15px 0px;" >Trailer assistant</h3>
+                <div class="main-body" id="publications-md" onmouseout="trailer_stop()" onmouseover="trailer_start()"  onclick="trailer_click()">
+                    <div class="one_trailer_video" style="width: 500px; position: relative;" id='trailer_image_wrapper'>
+                      <div class="two_trailer_video" id='trailer_image'>
+                        <video  width=100% muted autoplay loop>
+                          <source src="static/assets/img/trailer_chain.mp4" type="video/mp4">
+                        </video>
+                      </div>
+                      <img src='static/assets/img/trailer_chain.png' id='trailer_before' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function trailer_start() {
+                        document.getElementById('trailer_image').style.opacity = "1";
+                      }
+                    
+                      function trailer_stop() {
+                        document.getElementById('trailer_image').style.opacity = "0";
+                      }
+                      trailer_stop()
+                      function trailer_click() {
+                        var w = document.getElementById('trailer_image_wrapper').style.width
+                        if (w == "500px") {
+                          document.getElementById('trailer_image_wrapper').style.width = "1300px";
+                        } else {
+                          document.getElementById('trailer_image_wrapper').style.width = "500px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;"> Video: Tracking keypoints of moving trailers. </p>
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Train the neural network for scene perception with a focus on 3D vision scenarios, estimating optical flow, scene flow, and dense and long-range motion from a video sequence.
+                  
+                </p>
+                
+            </div>
+            
+            <div>
+                <h3 style="padding: 15px 0px;">vSLAM visualization</h3>
+                <!--
+                <div class="main-body" id="publications-md" onclick="vslam1_click()">
+                    <div style="width: 500px; position: relative;" id='vslam1_wrapper'>
+                      <img src='static/assets/img/vslam1.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function vslam1_click() {
+                        var element = document.getElementById('vslam1_wrapper')
+                        var w = element.style.width
+                        if (w == "500px") {
+                          element.style.width = "1300px";
+                        } else {
+                          element.style.width = "500px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;"> Figure: SLAM DATA visualization. </p>
+                -->
+                
+                <div class="main-body" id="publications-md" onclick="vslam2_click()">
+                    <div style="width: 500px; position: relative; margin-top: 10px;" id='vslam2_wrapper'>
+                      <img src='static/assets/img/vslam2.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function vslam2_click() {
+                        var element = document.getElementById('vslam2_wrapper')
+                        var w = element.style.width
+                        if (w == "500px") {
+                          element.style.width = "1300px";
+                        } else {
+                          element.style.width = "500px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;"> Figure: SLAM 3D Viewer Functions. </p>
+                <p style="padding: 30px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Develop 3D vSLAM scientific visualization tools. Render multi-sensor fusion point cloud of the Map, driving trajectory, driving trajectory of vSLAM localization, 
+                  and sensors trajectory. Perform 2D to 3D key point matching, projection, and rendering.
+                </p>
+            </div>
+            
+            <div>
+                <h3 style="padding: 15px 0px;">Online semantic segmentation</h3>
+                <div class="main-body" id="publications-md" onclick="segany1_click()">
+                    <div style="width: 500px; position: relative;  margin-top: 10px;" id='segany1_wrapper'>
+                      <img src='static/assets/img/segany1.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function segany1_click() {
+                        var element = document.getElementById('segany1_wrapper')
+                        var w = element.style.width
+                        if (w == "500px") {
+                          element.style.width = "1300px";
+                        } else {
+                          element.style.width = "500px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;"> Figure: Online semantic segmentation. </p>
+                <div class="main-body" id="publications-md" onclick="segany2_click()">
+                    <div style="width: 500px; position: relative; margin-top: 10px;" id='segany2_wrapper'>
+                      <img src='static/assets/img/segany2.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function segany2_click() {
+                        var element = document.getElementById('segany2_wrapper')
+                        var w = element.style.width
+                        if (w == "500px") {
+                          element.style.width = "1300px";
+                        } else {
+                          element.style.width = "500px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;"> Figure: Online semantic segmentation annotation. </p>
+                <p style="padding: 30px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Implement real-time online image semantic segmentation and annotation based on Meta AI segment anything framework.
+                </p>
+            </div>
+            </div>
+            
+        </div>
+    </section>
+    <!-- Publications  -->
+
+    <!-- Awards -->
+    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="awards">
+        <div class="container px-5">
+            <header onclick="nlp_click()">
+                <h2 id="awards-subtitle"><a href="javascript:void(0)">Natural language Processing</a> </h2>
+            </header>
+            <script type="text/javascript">
+                      function nlp_click() {
+                        var content = document.getElementById('nlp_content')
+                        if (content.style.display == "none") {
+                          content.style.display = "block"
+                        } else {
+                          content.style.display = "none"
+                        }
+                      }
+            </script>
+            
+            <div style="display:none;" id='nlp_content'>
+            <div>
+                <h3 style="padding: 15px 0px;">Language Evolution</h3>
+                <!-- 
+                <div class="main-body" id="publications-md">
+                    <div style="width: 1300px; position: relative;  margin-top: 10px;" >
+                      <img src='static/assets/img/sctree.png' width=45% >
+                    </div>
+
+                </div>
+                <p style="padding: 30px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  (Top) Representation of polysemous meanings of a word w in a semantic-tree graph. (Bottom) Graph representation of ‘mouse’ as the root node, generated by applying our approach to the English Wikipedia corpus
+                </p>
+                <div class="main-body" id="publications-md">
+                    <div style="width: 1300px; position: relative;  margin-top: 10px;" >
+                      <img src='static/assets/img/semanticchange.png' width=45% style=" position: relative;  margin-left: 10px;" >
+                    </div>
+
+                </div>
+                <p style="padding: 30px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Representation of the semantic changes for ‘mouse’ in our temporal dynamic graph. Blue nodes indicate the acquisition of a new meaning over time, while black nodes indicate unchanged word meanings.
+                </p>
+                -->
+                <div class="main-body" id="publications-md"  onclick="crosslingual_click()">
+                    <div style="width: 300px; position: relative;  margin-top: 10px;" id='crosslingual_wrapper'>
+                      <img src='static/assets/img/sc-crosslingual.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function crosslingual_click() {
+                        var element = document.getElementById('crosslingual_wrapper')
+                        var w = element.style.width
+                        if (w == "300px") {
+                          element.style.width = "1000px";
+                        } else {
+                          element.style.width = "300px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;"> 
+                  Figure: Representation of the detected semantic changes for the word translations ’mouse’, ’Maus’, and ’mus’ in three temporal dynamic graphs. Blue nodes indicate the acquisition of new meanings,
+                  while orange text additionally marks certain new meanings that are considered highly similar, i.e., undergoing consistent acquisition change. 
+                </p>
+                
+                
+                <!-- 
+                <p style="padding: 30px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Representation of the detected semantic changes for the word translations ’mouse’, ’Maus’, and ’mus’ in three temporal dynamic graphs. Blue nodes indicate the acquisition of new meanings, while orange text additionally marks certain new meanings that are considered highly similar, i.e., undergoing consistent acquisition change.
+                </p>
+                -->
+                <p style="padding: 30px 0px 0px 0px; line-height: 2rem; font-size: 1.2rem;">
+                    Research on the cross-language lexical semantic changes, design an unsupervised clustering model applied to
+                    mBERT word embeddings to generate temporal-spatial dynamics of lexical semantic changes.
+                </p>
+                <p style="padding: 10px 0px 0px 0px; line-height: 2rem; font-size: 1.2rem;">
+                    The proposed method is able to capture nuanced changes in both high- and low-frequency word senses across time and languages,
+                    including the acquisition and loss of these senses over time. 
+                    This method achieves the <a href="https://aclanthology.org/2024.eacl-long.93/">state of art result in the SemEval2020 binary classification </a> task across four languages. 
+                    It is also a visualization tool to detect semantic changes in both intra-language and inter-language setups.
+                </p>
+                
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  This work is published in the conference EACL2024. The <a href="https://gitlab.com/xiaohaima/lexical-dynamic-graph/" > code and data </a> are made publicly available.
+                </p>
+            </div>
+            
+            <div>
+                <h3 style="padding: 15px 0px;">Novel word senses detection</h3>
+                <div class="main-body" id="publications-md" onclick="novelsensedetection_click()">
+                    <div style="width: 300px; position: relative;  margin-top: 10px;" id='novelsensedetection_wrapper'>
+                      <img src='static/assets/img/novelsensedetection.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function novelsensedetection_click() {
+                        var element = document.getElementById('novelsensedetection_wrapper')
+                        var w = element.style.width
+                        if (w == "300px") {
+                          element.style.width = "800px";
+                        } else {
+                          element.style.width = "300px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;"> 
+                  Figure: An illustration of the workflow for the two novel word senses detection subtasks. Unknown word usages refer to usages found at a later time period, 
+                  and their mappings with dictionary sense entries are unknown.
+                </p>
+                <!--
+                <p style="padding: 30px 0px 0px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  An illustration of the workflow for the two AXOLOTL-24 subtasks. Unknown word usages refer to usages found at a later time period, and their mappings with dictionary sense entries are unknown.
+                </p>
+                -->
+                <p style="padding: 30px 0px 0px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Design a lexical semantic change detection model to detect novel senses not present in the dictionary. 
+                  Utilize the capabilities of large language models to summarize the detected novel senses and generate dictionary definitions.
+                </p>
+                
+                <p style="padding: 10px 0px 0px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  In Subtask 1, the proposed system outperforms the baseline system by a large margin.
+                </p>
+                
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  In Subtask 2, the system ranks first in Finnish and German, and ranks second in Russian on the test-phase leaderboard. 
+                </p>
+                
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  This work is published at the 5th International Workshop on Computational Approaches to Historical Language Change 2024 (LChange24). 
+                  The <a href="https://github.com/xiaohemaikoo/axolotl24-ABDN-NLP" > code and data </a> are made publicly available.
+                </p>
+                
+            </div>
+
+        </div>
+    </section>
+    <!-- Awards -->
+    
+    <!-- Awards -->
+    <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="awards">
+        <div class="container px-5">
+            <header onclick="sa_click()">
+                <h2 id="awards-subtitle"><a href="javascript:void(0)">Software and Algorithm Design</a> </h2>
+            </header>
+            <script type="text/javascript">
+                      function sa_click() {
+                        var content = document.getElementById('sa_content')
+                        if (content.style.display == "none") {
+                          content.style.display = "block"
+                        } else {
+                          content.style.display = "none"
+                        }
+                      }
+            </script>
+            
+            <div style="display:none;" id='sa_content'>
+            <div>
+                <a name="omnibox"></a>
+                <h3 style="padding: 15px 0px;">Omnibox of Browser (Search Bar)</h3>
+                
+                <div class="main-body" id="publications-md" onclick="omnibox_chrome_click()">
+                    <div style="width: 200px; position: relative;  margin-top: 10px;" id='omnibox_chrome_wrapper'>
+                      <img src='static/assets/img/omnibox_chrome.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function omnibox_chrome_click() {
+                        var element = document.getElementById('omnibox_chrome_wrapper')
+                        var w = element.style.width
+                        if (w == "200px") {
+                          element.style.width = "700px";
+                        } else {
+                          element.style.width = "200px";
+                        } 
+                      }
+                    </script>
+                </div>
+
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                    Figure: Omnibox in Chrome Browser.
+                </p>
+
+                <div class="main-body" id="publications-md" onclick="omnibox_click()">
+                    <div style="width: 200px; position: relative;  margin-top: 10px;" id='omnibox_wrapper'>
+                      <img src='static/assets/img/omnibox_swimlane.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function omnibox_click() {
+                        var element = document.getElementById('omnibox_wrapper')
+                        var w = element.style.width
+                        if (w == "200px") {
+                          element.style.width = "700px";
+                        } else {
+                          element.style.width = "200px";
+                        } 
+                      }
+                    </script>
+                </div>
+
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                    Figure: Swimlane diagram representing functionalities of Omnibox in Browser app.
+                </p>
+                
+                <div class="main-body" id="publications-md" onclick="omnibox_history_url_provider_click()">
+                    <div style="width: 300px; position: relative;  margin-top: 10px;"  id='omnibox_history_url_provider_wrapper'>
+                      <img src='static/assets/img/omnibox_history_url_provider.png' width=100%>
+                    </div>
+                    <script type="text/javascript">
+                      function omnibox_history_url_provider_click() {
+                        var element = document.getElementById('omnibox_history_url_provider_wrapper')
+                        var w = element.style.width
+                        if (w == "300px") {
+                          element.style.width = "1200px";
+                        } else {
+                          element.style.width = "300px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                  Figure: Activity diagram of history url provider in Omnibox. 
+                </p>
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Design and upgrade of browser kernel and app features based on the Chromium project, 
+                  one of the most complex large-scale software systems with 32 million lines of code written in C/C++, Java, Python, Android, C#, and web programming languages, utilizing advanced software design patterns.
+                </p>
+
+            </div>
+            
+            <div>
+                <h3 style="padding: 15px 0px;">High Performance Dynamic Network Forwarding</h3>
+                <div class="main-body" id="publications-md" onclick="HPC_forwarding_click()">
+                    <div style="width: 400px; position: relative;  margin-top: 10px;" id="HPC_forwarding_click_wrapper">
+                      <img src='static/assets/img/HPC_forwarding.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function HPC_forwarding_click() {
+                        var element = document.getElementById('HPC_forwarding_click_wrapper')
+                        var w = element.style.width
+                        if (w == "400px") {
+                          element.style.width = "1100px";
+                        } else {
+                          element.style.width = "400px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                  Figure: Structure of fusion gateway and access route in cloud computing.
+                </p>
+                
+                
+                <div class="main-body" id="publications-md" onclick="HPC_forwarding_alg_click()">
+                    <div style="width: 300px; position: relative;  margin-top: 10px;" id="HPC_forwarding_alg_wrapper">
+                      <img src='static/assets/img/HPC_forwarding_alg.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function HPC_forwarding_alg_click() {
+                        var element = document.getElementById('HPC_forwarding_alg_wrapper')
+                        var w = element.style.width
+                        if (w == "300px") {
+                          element.style.width = "1000px";
+                        } else {
+                          element.style.width = "300px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                  Figure: Structure of high performance dynamic network forwarding algorithm.
+                </p>
+
+                
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Design and optimize high performance dynamic network forwarding algorithm to achieve load balancing in Multi-core threads and Multi processes. 
+                  Optimization techniques such as DMA, shared memory, zero-copy transfers, cache alignment, cache miss reduction, CPU affinity, HugePages, inline assembly, disassembly, lock-free multi-threads were deployed.
+                </p>
+                
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Design software crash diagnosis algorithms. Debug network device drivers and Linux kernel. Debug segment fault, memory leak, dead loop, deadlock, other abnormal status.
+                </p>
+
+                
+            </div>
+
+        </div>
+    </section>
+    <!-- Awards -->
+    
+    <!-- Awards -->
+    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="awards">
+        <div class="container px-5">
+            <header>
+                <h2 id="awards-subtitle">Programming </h2>
+            </header>
+            <h3 style="position: relative;  margin-top: 15px;">GPU cuda - deeplearning api optimization</h3>
+            <p> Contributions to the Baidu <a href="https://github.com/PaddlePaddle/Paddle"> PaddlePaddle</a> deep learning (APIs) support float16 precision. <a href="https://github.com/PaddlePaddle/Paddle/pull/45496"> code </a> <a href="https://github.com/PaddlePaddle/Paddle/pull/45817"> code </a> </p>
+            
+            <h3 style="position: relative;  margin-top: 15px;">C/C++</h3>
+            <p> Senior software engineer at Huawei work on parallel computing algorithms and software developments, mostly work on network design of <a href="https://www.dpdk.org/ "> DPDK </a> and browser kernel of <a href="https://www.chromium.org/">Chromium</a></p>
+            
+            <h3 style="position: relative;  margin-top: 15px;">python</h3>
+            <p> Contributions to the <a href="https://github.com/3dgeo-heidelberg/py4dgeo"> py4dgeo</a> 4D point cloud analysis library. </p>
+            <p> Contributions to the <a href="https://github.com/ssciwr/AMMICO"> AMMICO</a>  - AI Media and Misinformation Content Analysis Tool. </p>
+        </div>
+    </section>
+    <!-- Awards -->
+    
+    
+    <!-- Awards -->
+    <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="awards">
+        <div class="container px-5">
+            <header>
+                <h2 id="awards-subtitle">Other Skills </h2>
+            </header>
+            <!-- basic knowledge and experiences of ... (next) -->
+            <h3 style="position: relative;  margin-top: 10px;">Computer Vision</h3>
+            <p> Scene flow, Optical flow, 3D reconstruction, <a href="https://gitlab.com/xiaohemaikoo/cv-3d-reconstruction"> SFM </a>, SLAM, Monocular/Binocular vision, multiview geometry, NeRF, 3D Gaussian Splatting. </p>
+            
+            <h3 style="position: relative;  margin-top: 10px;">NLP</h3>
+            <p> Static and dynamic word embedding, Contextualized word embedding, Word2vec, BERT, GPT, Diffusion. </p>
+            
+            <h3 style="position: relative;  margin-top: 10px;">Deep Learning</h3>
+            <p> FNN, CNN, GNN, GAN, RNN, LSTM, Transformer, Geometric deep learning. PyTorch.</p>
+            
+            <h3 style="position: relative;  margin-top: 10px;">Web design</h3>
+            <p> Frontend, Backend, HTML/CSS, JavaScript, Nginx, Servlet, PHP, FastAPI, Flask, Sanic, React. </p>
+            
+            <h3 style="position: relative;  margin-top: 10px;">Others</h3>
+            <p> Anaconda, Git, Latex, Compile script, Databank, Perf tools, Docker/Containers, Kubernetes. </p>
+            
+        </div>
+    </section>
+    <!-- Awards -->
+    
+    <!-- Awards -->
+    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="awards">
+        <div class="container px-5">
+            <header>
+                <h2 id="awards-subtitle">Publications </h2>
+            </header>
+            
+            <p> Ma, Xianghe, Dominik Schlechtweg, and Wei Zhao. <a href="https://arxiv.org/abs/2406.00656">Presence or Absence: Are Unknown Word Usages in Dictionaries?</a> arXiv preprint arXiv:2406.00656 (2024). </p>
+            
+            <p> Ma, Xianghe, Michael Strube, and Wei Zhao. <a href="https://aclanthology.org/2024.eacl-long.93/">Graph-based Clustering for Detecting Semantic Change Across Time and Languages.<a/> Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers). 2024. </p>
+
+            <p> Dumitrescu, D., Ulusoy, I. S., Andriushchenko, P., Daskalakis, G., Kempf, D., & Ma, X. (2023). <a href="https://osf.io/preprints/socarxiv/v8txj">AMMICO, an AI Media and Misinformation Content Analysis Tool.</a> SocArXiv. October, 13. </p>
+        </div>
+    </section>
+    <!-- Awards -->
+
+
+    <!-- Footer-->
+    <footer class="bg-bottom text-center py-5">
+        <div class="container px-5">
+            <div class="text-white-50 small">
+                <div id="copyright-text" class="mb-2">© XIanghe Ma. All Rights Reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
