@@ -579,11 +579,120 @@
                       }
             </script>
             
-            <div style="display:none;" id='sa_content'>
+        <div style="display:none;" id='sa_content'>
+		
+			
+			<div>
+                <a name="omnibox"></a>
+                <h3 style="padding: 15px 0px;" onclick="mainframe_click()">Mainframe z/OS , VSEn</h3>
+                <script type="text/javascript">
+                  function mainframe_click() {
+                        var content = document.getElementById('mainframe')
+                        if (content.style.display == "none") {
+                          content.style.display = "block"
+                        } else {
+                          content.style.display = "none"
+                        }
+                  }
+                </script>
+				
+				<div id='mainframe' style="display:none;">
+				
+                <div class="main-body" id="publications-md" onclick="navigator_click()">
+                    <div style="width: 300px; position: relative;  margin-top: 10px;" id='navigator'>
+                      <img src='static/assets/img/navigator.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function navigator_click() {
+                        var element = document.getElementById('navigator')
+                        var w = element.style.width
+                        if (w == "300px") {
+                          element.style.width = "1200px";
+                        } else {
+                          element.style.width = "300px";
+                        } 
+                      }
+                    </script>
+                </div>
+
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;" >
+                    Figure: VSEn nvaigator.
+                </p>
+				<p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Lead and support Java-based middleware modernization initiatives, including code review, 
+				  handling deprecation and compatibility issues, and guiding developers during migration from Java 5 to Java 8 and Java 21 LTS.
+                </p>
+
+
+                <div class="main-body" id="publications-md" onclick="zOS_click()">
+                    <div style="width: 300px; position: relative;  margin-top: 10px;" id='zOS'>
+                      <img src='static/assets/img/zOS.png' width=100% >
+                    </div>
+                    <script type="text/javascript">
+                      function zOS_click() {
+                        var element = document.getElementById('zOS')
+                        var w = element.style.width
+                        if (w == "300px") {
+                          element.style.width = "1200px";
+                        } else {
+                          element.style.width = "300px";
+                        } 
+                      }
+                    </script>
+                </div>
+
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                    Figure: zOS Primary Option Menu.
+                </p>
+				<p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Modernize and integrate OpenSSL 3.x into legacy enterprise operating system and middleware environments, 
+				  including adaptation for mainframe architectures, cross-platform compilation, compatibility migration, and performance optimization.
+                </p>
+                
+                <div class="main-body" id="publications-md" onclick="gofflinker_click()">
+                    <div style="width: 300px; position: relative;  margin-top: 10px;"  id='gofflinker'>
+                      <img src='static/assets/img/gofflinker.png' width=100%>
+                    </div>
+                    <script type="text/javascript">
+                      function gofflinker_click() {
+                        var element = document.getElementById('gofflinker')
+                        var w = element.style.width
+                        if (w == "300px") {
+                          element.style.width = "800px";
+                        } else {
+                          element.style.width = "300px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                  Figure: fix the bug in the link editor of C - goff prelinker. 
+                </p>
+                <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
+                  Maintain and modernize legacy Mainframe operating system (VSEn) components by resolving critical defects,
+				  improving system performance, and eliminating deprecated and non-compliant implementations to enhance software stability, security, and maintainability.
+                </p>
+				
+				</div>
+            </div>
+			
+		
             <div>
                 <a name="omnibox"></a>
-                <h3 style="padding: 15px 0px;">Omnibox of Browser (Search Bar)</h3>
-                
+                <h3 style="padding: 15px 0px;" onclick="hw_browser_click()">Omnibox of Browser (Search Bar)</h3>
+                <script type="text/javascript">
+                  function hw_browser_click() {
+                        var content = document.getElementById('hw_browser')
+                        if (content.style.display == "none") {
+                          content.style.display = "block"
+                        } else {
+                          content.style.display = "none"
+                        }
+                  }
+                </script>
+				
+				<div id='hw_browser' style="display:none;">
+				
                 <div class="main-body" id="publications-md" onclick="omnibox_chrome_click()">
                     <div style="width: 200px; position: relative;  margin-top: 10px;" id='omnibox_chrome_wrapper'>
                       <img src='static/assets/img/omnibox_chrome.png' width=100% >
@@ -601,9 +710,10 @@
                     </script>
                 </div>
 
-                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;" >
                     Figure: Omnibox in Chrome Browser.
                 </p>
+
 
                 <div class="main-body" id="publications-md" onclick="omnibox_click()">
                     <div style="width: 200px; position: relative;  margin-top: 10px;" id='omnibox_wrapper'>
@@ -649,11 +759,26 @@
                   Design and upgrade of browser kernel and app features based on the Chromium project, 
                   one of the most complex large-scale software systems with 32 million lines of code written in C/C++, Java, Python, Android, C#, and web programming languages, utilizing advanced software design patterns.
                 </p>
-
+				
+				</div>
             </div>
             
             <div>
-                <h3 style="padding: 15px 0px;">High Performance Dynamic Network Forwarding</h3>
+                <h3 style="padding: 15px 0px;" onclick="hw_hpc_network_click()">High Performance Dynamic Network Forwarding</h3>
+				
+				<script type="text/javascript">
+                  function hw_hpc_network_click() {
+                        var content = document.getElementById('hw_hpc_network')
+                        if (content.style.display == "none") {
+                          content.style.display = "block"
+                        } else {
+                          content.style.display = "none"
+                        }
+                  }
+                </script>
+				
+				<div id='hw_hpc_network' style="display:none;">
+
                 <div class="main-body" id="publications-md" onclick="HPC_forwarding_click()">
                     <div style="width: 400px; position: relative;  margin-top: 10px;" id="HPC_forwarding_click_wrapper">
                       <img src='static/assets/img/HPC_forwarding.png' width=100% >
@@ -705,6 +830,7 @@
                   Design software crash diagnosis algorithms. Debug network device drivers and Linux kernel. Debug segment fault, memory leak, dead loop, deadlock, other abnormal status.
                 </p>
 
+				</div>
                 
             </div>
 
