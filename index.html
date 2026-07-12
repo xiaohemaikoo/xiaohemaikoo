@@ -666,8 +666,29 @@
                     </script>
                 </div>
                 <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
-                  Figure: fix the bug in the link editor of C - goff prelinker. 
+                  Figure: Fix the bug in the link editor of C - goff prelinker. 
                 </p>
+                
+                <div class="main-body" id="publications-md" onclick="jdbc_click()">
+                    <div style="width: 300px; position: relative;  margin-top: 10px;"  id='jdbc'>
+                      <img src='static/assets/img/jdbc.png' width=100%>
+                    </div>
+                    <script type="text/javascript">
+                      function jdbc_click() {
+                        var element = document.getElementById('jdbc')
+                        var w = element.style.width
+                        if (w == "300px") {
+                          element.style.width = "800px";
+                        } else {
+                          element.style.width = "300px";
+                        } 
+                      }
+                    </script>
+                </div>
+                <p style="padding: 20px 0px; line-height: 2rem; font-size: 1.2rem; text-align:center;">
+                  Figure: Implement JDBC streaming queries.
+                </p>
+                
                 <p style="padding: 10px 0px; line-height: 2rem; font-size: 1.2rem;">
                   Maintain and modernize legacy Mainframe operating system (VSEn) components by resolving critical defects,
 				  improving system performance, and eliminating deprecated and non-compliant implementations to enhance software stability, security, and maintainability.
